@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/supply-chain-mcp -->
-[![MCP Scorecard: 86/100](https://img.shields.io/badge/proofof.ai-86%2F100-5b21b6)](https://proofof.ai/scorecard/supply-chain-mcp.html)
 
 # Supply Chain MCP
 
@@ -12,7 +11,6 @@ mcp-name: io.github.CSOAI-ORG/supply-chain-mcp
 # Supply Chain Management MCP Server
 
 [![PyPI](https://img.shields.io/pypi/v/supply-chain-mcp)](https://pypi.org/project/supply-chain-mcp/) [![Python](https://img.shields.io/pypi/pyversions/supply-chain-mcp)](https://pypi.org/project/supply-chain-mcp/)
-
 
 > **By [MEOK AI Labs](https://meok.ai)** -- Sovereign AI tools for everyone.
 
@@ -100,11 +98,8 @@ Build something that touches users? You need compliance. MEOK ships 38 governanc
 npx meok-setup --pack governance
 ```
 
-
 → Full catalogue: [councilof.ai](https://councilof.ai)
 → MEOK AI Labs: [meok.ai](https://meok.ai)
-
-
 
 ## Configuration
 
