@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "supply-chain-mcp"
-version = "1.0.9"
+version = "1.0.10"
 readme = "README.md"
 description = "Supply chain management and logistics tools for AI agents. Capabilities: shipment tracking, inventory management, supplier scorecards, demand forecasting, route optimization. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -28,4 +28,5 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
+supply-chain-mcp = "server:main"
 supply_chain_mcp = "server:main"
