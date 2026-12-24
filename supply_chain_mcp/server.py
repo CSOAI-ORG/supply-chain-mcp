@@ -23,7 +23,7 @@ from collections import defaultdict
 from mcp.server.fastmcp import FastMCP
 
 # ── Authentication ──────────────────────────────────────────────
-from auth_middleware import check_access
+from .auth_middleware import check_access
 import urllib.request as _meter_urlreq
 import urllib.error as _meter_urlerr
 
